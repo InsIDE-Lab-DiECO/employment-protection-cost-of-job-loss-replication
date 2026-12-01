@@ -10,6 +10,7 @@ authors:
     given-names: Daniela
     affiliation: University of Insubria
 version: 1.0.0
+doi: 10.5281/zenodo.24713751
 license: CC-BY-4.0
 repository-code: "https://github.com/InsIDE-Lab-DiECO/employment-protection-cost-of-job-loss-replication"
 keywords:

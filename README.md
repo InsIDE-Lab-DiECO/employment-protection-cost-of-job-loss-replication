@@ -78,3 +78,9 @@ This replication package is released under the Creative Commons Attribution 4.0 
 ## Citation
 
 If you use this replication package, please cite the article above. Citation metadata are provided in `CITATION.cff`.
+
+## DOI
+
+This replication package is archived at Zenodo:
+
+[10.5281/zenodo.24713751](https://doi.org/10.5281/zenodo.24713751)
