@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the following article."
+type: software
+title: "Replication package for: Does Weaker Employment Protection Lower the Cost of Job Loss?"
+authors:
+  - family-names: Francesconi
+    given-names: Marco
+    affiliation: University of Essex
+  - family-names: Sonedda
+    given-names: Daniela
+    affiliation: University of Insubria
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/InsIDE-Lab-DiECO/employment-protection-cost-of-job-loss-replication"
+keywords:
+  - replication package
+  - layoffs
+  - employment protection
+  - dual labor markets
+  - difference-in-differences
+preferred-citation:
+  type: article
+  title: "Does Weaker Employment Protection Lower the Cost of Job Loss?"
+  authors:
+    - family-names: Francesconi
+      given-names: Marco
+    - family-names: Sonedda
+      given-names: Daniela
+  journal: "Journal of Human Resources"
+  year: 2026
+  doi: 10.3368/jhr.0725-14408R2
