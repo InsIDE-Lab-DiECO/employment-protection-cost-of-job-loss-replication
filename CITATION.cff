@@ -29,3 +29,20 @@ preferred-citation:
   journal: "Journal of Human Resources"
   year: 2026
   doi: 10.3368/jhr.0725-14408R2
+  url: "https://jhr.uwpress.org/content/early/2026/07/02/jhr.0725-14408R2"
+references:
+  - type: article
+    title: "Starting Out on the Right Foot: Employment Effects of an On-the-Job Training Program"
+    authors:
+      - family-names: Maida
+        given-names: Agata
+      - family-names: Sonedda
+        given-names: Daniela
+    journal: "Journal of Human Resources"
+    volume: 59
+    issue: 3
+    start: 905
+    end: 928
+    year: 2024
+    doi: 10.3368/jhr.1119-10578R2
+    url: "https://jhr.uwpress.org/content/59/3/905"

@@ -1,7 +1,18 @@
 # employment-protection-cost-of-job-loss-replication
 ## Replication package for "Does Weaker Employment Protection Lower the Cost of Job Loss?" by Marco Francesconi and Daniela Sonedda (Journal of Human Resources, 2026).
 
-> Francesconi, M. and Sonedda, D. (2026). "Does Weaker Employment Protection Lower the Cost of Job Loss?" *Journal of Human Resources*, published online ahead of print. [https://doi.org/10.3368/jhr.0725-14408R2](https://doi.org/10.3368/jhr.0725-14408R2)
+## Reference
+
+Francesconi, M. and Sonedda, D. (2026). "Does Weaker Employment Protection Lower the Cost of Job Loss?" *Journal of Human Resources*, published online ahead of print, July 13, 2026.
+
+- Article: [https://jhr.uwpress.org/content/early/2026/07/02/jhr.0725-14408R2](https://jhr.uwpress.org/content/early/2026/07/02/jhr.0725-14408R2)
+- DOI: [10.3368/jhr.0725-14408R2](https://doi.org/10.3368/jhr.0725-14408R2)
+
+Related article (the dataset construction follows the same procedure):
+
+Maida, A. and Sonedda, D. (2024). "Starting Out on the Right Foot: Employment Effects of an On-the-Job Training Program." *Journal of Human Resources*, 59(3), 905–928. [https://jhr.uwpress.org/content/59/3/905](https://jhr.uwpress.org/content/59/3/905), DOI: [10.3368/jhr.1119-10578R2](https://doi.org/10.3368/jhr.1119-10578R2). Replication package: [InsIDE-Lab-DiECO/starting-out-on-the-right-foot-replication](https://github.com/InsIDE-Lab-DiECO/starting-out-on-the-right-foot-replication).
+
+## Overview
 
 This repository contains the Stata do-files and R scripts needed to replicate all tables and figures in the article. The underlying microdata are confidential and cannot be shared; however, all estimated coefficients and bootstrapped standard errors are provided, so that **all figures can be replicated without access to the original data**.
 
@@ -9,7 +20,7 @@ The authors' full instructions are in `Readme.pdf`.
 
 ## Data Availability and Provenance
 
-- **CICO microdata (not included).** The analysis uses the Campione Integrato delle Comunicazioni Obbligatorie (CICO), second-quarter 2017 version, owned by Italy's Ministry of Labour and Social Policies. The raw data are confidential and are not included in this repository. Researchers interested in accessing the data should refer to [https://dati.lavoro.gov.it/microdati-la-ricerca](https://dati.lavoro.gov.it/microdati-la-ricerca). The dataset construction follows the procedure used in Maida and Sonedda (2024), *Journal of Human Resources*, 59(3), 905–928 ([replication package](https://github.com/InsIDE-Lab-DiECO/starting-out-on-the-right-foot-replication)).
+- **CICO microdata (not included).** The analysis uses the Campione Integrato delle Comunicazioni Obbligatorie (CICO), second-quarter 2017 version, owned by Italy's Ministry of Labour and Social Policies. The raw data are confidential and are not included in this repository. Researchers interested in accessing the data should refer to [https://dati.lavoro.gov.it/microdati-la-ricerca](https://dati.lavoro.gov.it/microdati-la-ricerca). The dataset construction follows the procedure used in Maida and Sonedda (2024) (see the related article above).
 - **OECD data (included, `data/`).** Country-level OECD indicators of employment protection legislation (`OECD_EPL_index.dta`, `EPL_tempjobs.dta`) and labour-market indicators (`OECD_wellmatched.dta`), used exclusively for Figure 1.
 - **Estimates (included).** Estimated coefficients and bootstrapped standard errors produced by the Stata and R estimation steps (`csv/`, `intermediate_data/`, `Arthur_Output/`).
 
