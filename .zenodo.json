@@ -1,0 +1,19 @@
+{
+  "title": "Replication package for: Does Weaker Employment Protection Lower the Cost of Job Loss?",
+  "upload_type": "software",
+  "description": "<p>Replication package for Francesconi, M. and Sonedda, D. (2026), \"Does Weaker Employment Protection Lower the Cost of Job Loss?\", <em>Journal of Human Resources</em>, https://doi.org/10.3368/jhr.0725-14408R2.</p><p>The package contains the Stata do-files and R scripts needed to replicate all tables and figures in the article. The underlying CICO microdata are confidential and are not included; all estimated coefficients and bootstrapped standard errors are provided, so that all figures can be replicated without access to the original data.</p>",
+  "creators": [
+    {"name": "Francesconi, Marco", "affiliation": "University of Essex"},
+    {"name": "Sonedda, Daniela", "affiliation": "University of Insubria"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["replication package", "layoffs", "employment protection", "dual labor markets", "difference-in-differences", "Italy", "Stata", "R"],
+  "related_identifiers": [
+    {"identifier": "10.3368/jhr.0725-14408R2", "relation": "isSupplementTo", "resource_type": "publication-article", "scheme": "doi"},
+    {"identifier": "10.3368/jhr.1119-10578R2", "relation": "references", "resource_type": "publication-article", "scheme": "doi"}
+  ],
+  "version": "1.0.0",
+  "references": [
+    "Francesconi, M. and Sonedda, D. (2026). \"Does Weaker Employment Protection Lower the Cost of Job Loss?\" Journal of Human Resources, published online ahead of print. https://doi.org/10.3368/jhr.0725-14408R2"
+    ]
+}
